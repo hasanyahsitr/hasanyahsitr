@@ -1,26 +1,21 @@
-# Hasan Yahşi
+### Hasan Yahşi
+**Systems & Full-Stack Engineer** · İzmir, Türkiye · [hasanyahsi.com](https://hasanyahsi.com) · [hasan@hasanyahsi.com](mailto:hasan@hasanyahsi.com)
 
-**Systems & Full-Stack Engineer** — İzmir, Türkiye
+> I design, containerize, and operate production web, cloud, and AI infrastructure end to end — from Linux systems and CI/CD pipelines to DNS and live operations.
 
-I design, build, and operate production web, cloud, and AI infrastructure end to end—from Linux systems, containers, and CI/CD pipelines to DNS and live operations.
+#### What I Build
+- **AI Developer Tooling & MCP** — Turning heavy research compilers, model runtimes, and MCP servers into reproducible, single-command Docker and CLI workflows.
+- **Cloud & Systems** — Automated Spot VM build pipelines, isolated execution sandboxes, edge routing, and zero-touch deployments.
+- **Production Web Systems** — End-to-end TypeScript applications, webhook automation, and authentication pipelines.
 
-## Focus Areas
+#### Stack
+`Linux` `Docker` `BuildKit` `Google Cloud` `Cloudflare Workers` `TypeScript` `Next.js` `Node.js` `React` `Firebase` `MCP` `GitHub Actions`
 
-| Area | Scope |
-| --- | --- |
-| **AI Tooling & MCP Infrastructure** | Packaging heavy developer runtimes, model pipelines, and MCP servers into reproducible single-command Docker and CLI workflows. |
-| **Cloud & Systems Engineering** | Linux administration, Docker/BuildKit, Google Cloud (Spot VMs, Cloud Run, Artifact Registry), Cloudflare Workers & DNS. |
-| **Production Web Systems** | TypeScript, Next.js, React, Node.js, Firebase, authentication, and webhook automation. |
+#### How I Work
+| Principle | Practice |
+| :--- | :--- |
+| **Reproducible by default** | If a build takes hours or breaks on a clean machine, automate and containerize it. |
+| **Full-stack ownership** | Direct responsibility from container and network layer to DNS and production uptime. |
+| **Verified, not mocked** | Every release ships with real build outputs and live tests. |
 
-## Engineering Principles
-
-- **Reproducible by default.** If a tool takes hours to compile or breaks on a clean machine, containerize and automate it.
-- **Full-stack ownership.** Direct responsibility from container and network configuration to production reliability.
-- **Real verification.** Validate against real builds, live endpoints, and automated tests—never mock demos.
-
-## Contact
-
-- **Web:** [hasanyahsi.com](https://hasanyahsi.com)
-- **Email:** [hasan@hasanyahsi.com](mailto:hasan@hasanyahsi.com)
-
-Open to AI infrastructure consulting, private CI/sandbox deployments, and senior engineering collaborations.
+<sub>Open to AI infrastructure consulting, private CI/sandbox setups, and senior engineering collaborations — reach out at <a href="mailto:hasan@hasanyahsi.com">hasan@hasanyahsi.com</a>.</sub>
